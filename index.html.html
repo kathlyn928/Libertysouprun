@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+   <meta charset="UTF-8">
+
+    <title>The Liberty Soup Run</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+
+            padding: 0;
+
+            line-height: 1.5;
+
+            background-color: #f4f4f4;
+
+        }
+
+        header {
+
+            background-color: #2b6cb0;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 30px 20px;
+
+        }
+
+        header h1 {
+
+            margin: 0;
+
+        }
+
+        main {
+
+            max-width: 900px;
+
+            margin: 20px auto;
+
+            padding: 0 20px;
+
+        }
+
+        section {
+
+            background-color: white;
+
+            padding: 20px;
+
+            margin-bottom: 20px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+
+        }
+
+        h2 {
+
+            color: #2b6cb0;
+
+        }
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 10px 15px;
+
+            background-color: #2b6cb0;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 6px;
+
+            margin-top: 10px;
+
+        }
+
+        form input, form textarea {
+
+            width: 100%;
+
+            padding: 8px;
+
+            margin-top: 6px;
+
+            margin-bottom: 10px;
+
+            border: 1px solid #ccc;
+
+            border-radius: 4px;
+
+        }
+
+        footer {
+
+            text-align: center;
+
+            color: #555;
+
+            padding: 20px;
+
+            font-size: 0.9rem;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>The Liberty Soup Run</h1>
+
+        <p>Helping the Homeless</p>
+
+    </header>
+
+
+
+    <main>
+
+        <section>
+
+            <h2>About the Liberty Soup Run</h2>
+
+            <p> The Liberty Soup Run is a volunteer led charity dedicated to supporting people experiencing homelessness across Dublin. With a team of over 20 committed volunteers, the group operates from a specially equipped van fitted with shelves stocked with food, clothing, and toiletries.
+
+The Liberty Soup Run operates throughout Dublin City on Monday and Tuesday evenings, bringing essential supplies, Tea and coffee directly to those in need. Every Thursday, the team sets up on Thomas Street, where tables are laid out to serve hot food, distribute clothing and toiletries, and just as importantly offer a friendly chat and sense of community. On Fridays, a similar service is provided in Tallaght. continuing the charity’s mission to bring comfort, dignity, and compassion to those facing homelessness. </p>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>Volunteer</h2>
+
+            <p>If you would like to Volunteer, please fill out the form below or contact us directly.</p>
+
+            <form id="contact" onsubmit="alert('Thank you! This is a demo form.'); return false;">
+
+                <label for="name">Name:</label>
+
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+
+
+                <label for="email">Email:</label>
+
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+
+
+
+                <label for="message">Message:</label>
+
+                <textarea id="message" name="message" rows="4" placeholder="I can help on Saturdays..."></textarea>
+
+
+
+                <button class="btn" type="submit">Send (Demo)</button>
+
+            </form>
+
+            <p style="margin-top:12px;">Or email us directly: <a href="mailto:info@libertysouprun.org">info@libertysouprun.org</a>  Or conacat us on 0858246982</p>
+
+
+        </section>
+
+
+
+        <section>
+
+            <h2>Donation link </h2>
+
+            <p>If you can not come and volunteer a donation of any kind would be appreciated </p>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+        © <span id="year"></span> The Liberty Soup Run
+
+    </footer>
+
+
+
+    <script>
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
